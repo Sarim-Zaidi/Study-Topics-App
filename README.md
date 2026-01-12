@@ -2,6 +2,24 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+# 📚 Study Topics App
+
+A mobile application to track study topics and progress, built with **React Native (Expo)** and **Supabase**.
+
+ ## Tech Stack
+- **Frontend:** React Native (Expo Go)
+- **Backend:** Supabase (PostgreSQL)
+- **Auth:** Supabase Auth (Email/Password)
+- **State:** React Hooks (useState, useEffect)
+- **Navigation:** React Navigation (Tabs + Stack)
+
+## Features
+- User Authentication (Sign Up / Login / Logout)
+- CRUD Operations (Create, Read, Delete topics)
+- Real-time Data Sync
+- Secure Row Level Security (RLS) policies
+
+
 ## Get started
 
 1. Install dependencies
